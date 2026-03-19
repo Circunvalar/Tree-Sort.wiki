@@ -1,4 +1,4 @@
-    Procedimiento TreeSort
+    // Procedimiento TreeSort
 
     (lista: arreglo de elementos comparables)
 
