@@ -1,4 +1,6 @@
-Procedimiento TreeSort(lista: arreglo de elementos comparables)
+Procedimiento TreeSort
+
+(lista: arreglo de elementos comparables)
 
     // 1. Crear un árbol binario de búsqueda vacío
     árbol ← ÁrbolBinarioBúsqueda vacío
