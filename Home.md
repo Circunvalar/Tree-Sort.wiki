@@ -36,7 +36,6 @@ El BST mantiene automáticamente la propiedad de orden: todos los nodos a la izq
 
 Después de insertar en BST y hacer in-order → resultado: [1, 2, 3, 5, 8, 9]
 
-![Ejemplo de Binary Search Tree usado en Tree Sort](https://media.geeksforgeeks.org/wp-content/uploads/20240502183132/BST.webp)
 
 *(Árbol BST clásico – el recorrido in-order da los valores en orden ascendente)*
 
