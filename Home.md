@@ -1,17 +1,9 @@
 # 🌳 Tree Sort
 
-**Tree Sort** (también conocido como **BST Sort** o **Binary Tree Sort**) es un algoritmo de ordenamiento basado en **Binary Search Tree (BST)**.  
-
-Inserta todos los elementos en un BST y luego realiza un **recorrido In-Order** para obtener la lista ordenada.
-
-> **"El árbol ya guarda los elementos ordenados; solo hay que leerlos en el orden correcto."**
-
 ## 📋 Índice rápido
 - [Historia →](./Historia)
 - [Cómo funciona →](./Funcionamiento)
 - [Complejidad →](./Complejidad)
-
-# 🌳 Tree Sort (Ordenamiento por Árbol Binario de Búsqueda)
 
 **Tree Sort** es un algoritmo de ordenamiento que utiliza un **Árbol Binario de Búsqueda (BST – Binary Search Tree)** para ordenar una lista de elementos.
 
