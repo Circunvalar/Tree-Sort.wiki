@@ -36,11 +36,6 @@ El BST mantiene automáticamente la propiedad de orden: todos los nodos a la izq
 
 Después de insertar en BST y hacer in-order → resultado: [1, 2, 3, 5, 8, 9]
 
-
-*(Árbol BST clásico – el recorrido in-order da los valores en orden ascendente)*
-
-Otro ejemplo visual de estructura BST correcta vs incorrecta:
-
 ![BST válido vs inválido](https://i.ibb.co/tpSjysV5/Diagrama-en-blanco.png)
 
 *(Izquierda: BST correcto → Tree Sort funciona. Derecha: estructura inválida → no sirve para ordenar)*
