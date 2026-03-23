@@ -41,7 +41,7 @@ Después de insertar en BST y hacer in-order → resultado: [1, 2, 3, 5, 8, 9]
 
 Otro ejemplo visual de estructura BST correcta vs incorrecta:
 
-![BST válido vs inválido](https://cdn.programiz.com/sites/tutorial2program/files/bst-vs-not-bst.png)
+![BST válido vs inválido](https://ibb.co/VYdnXSf8)
 
 *(Izquierda: BST correcto → Tree Sort funciona. Derecha: estructura inválida → no sirve para ordenar)*
 
