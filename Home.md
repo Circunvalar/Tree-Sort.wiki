@@ -30,8 +30,6 @@ Después de insertar en BST y hacer in-order → resultado: [1, 2, 3, 5, 8, 9]
 
 ![BST válido vs inválido](https://i.ibb.co/tpSjysV5/Diagrama-en-blanco.png)
 
-*(Izquierda: BST correcto → Tree Sort funciona. Derecha: estructura inválida → no sirve para ordenar)*
-
 ## Características clave
 
 - **Ventaja principal**: Muy fácil de entender y enseñar (ideal para aprender estructuras de datos).
