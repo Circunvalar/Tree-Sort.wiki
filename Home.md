@@ -15,7 +15,4 @@ Inserta todos los elementos en un BST y luego realiza un **recorrido In-Order** 
 - [Códigos →](./Implementaciones)
 - [Ejemplo paso a paso →](./Ejemplo)
 
-**Estado**: ✅ Algoritmo educativo + online sorting  
 **Año de origen**: Concepto 1960 (con los BST)
-
-¡Bienvenido a la wiki más completa de Tree Sort en español! ⭐
