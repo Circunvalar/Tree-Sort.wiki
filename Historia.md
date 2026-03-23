@@ -77,14 +77,8 @@ Es el puente perfecto entre:
 
 ---
 
-**Fuentes principales (puedes enlazarlas en tu wiki):**
+**Fuentes principales:**
 - Wikipedia: [Binary Search Tree – History](https://en.wikipedia.org/wiki/Binary_search_tree)
 - Wikipedia: [Tree sort](https://en.wikipedia.org/wiki/Tree_sort) (cita al libro de 1986)
 - Baeldung: Sorting in Binary Trees
 - Libro 1986: McLuckie & Barber – Sorting routines for microcomputers
-
-¡Esta página ahora es **profunda, académica y atractiva**! Tiene más de 3 veces el detalle que tenía antes.
-
-¿Quieres que ahora te haga la versión mejorada de **Funcionamiento** o **Complejidad** con el mismo nivel de profundidad? ¿O prefieres que te entregue el **Sidebar completo + todas las páginas actualizadas**?
-
-Solo dime y te lo entrego en el siguiente mensaje listo para pegar 🚀
